@@ -1,2 +1,2 @@
 print("Sahana", "5th sem")
-print("VVCE", "Mysore")
+print("VVCE", "CSE")
